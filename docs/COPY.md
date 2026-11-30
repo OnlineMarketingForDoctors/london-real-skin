@@ -938,10 +938,32 @@ renumbers 01 to 19 continuously. No treatment was added or removed to make that 
    to fourteen rather than the thirteen numbered in the document.
 2. **For men** uses the second of the two paragraphs offered, the one that leads on concerns rather
    than on physiological differences.
-3. **Vampire Facelift and Non Surgical Eye Lift are both kept**, although neither appears in the
-   document's new list. The eye lift sits with dermal fillers and facial contouring, the Vampire
-   Facelift with PRP under Regenerative. Injectables therefore runs to twenty-one, not nineteen.
+3. **Collagen Induction Therapy with Growth Factor and Non Surgical Eye Lift are both kept**,
+   although neither appears in the document's new list. The eye lift sits with dermal fillers and
+   facial contouring, the growth factor treatment with PRP under Regenerative. Injectables
+   therefore runs to twenty-one, not nineteen.
 4. **HydraBody gets a page of its own**, rather than pointing at HydraFacial.
+
+### "Vampire Facelift" is a trademark and must not be used
+
+The treatment formerly listed as **Vampire Facelift** is now
+**Collagen Induction Therapy with Growth Factor**, at
+`treatments/collagen-induction-therapy.html`. The old name is a registered trademark and cannot
+appear anywhere on the site, in copy, in a URL, in alt text or in schema. The old URLs 301 to the
+new one through `vercel.json`.
+
+Two things to be careful about when this treatment finally gets its page written:
+
+- **The name collides with microneedling.** `treatments/microneedling-london.html` already calls
+  itself "collagen induction therapy" &mdash; it is the eyebrow above its opening section, the
+  phrase in its H2, and the `alternateName` in its MedicalProcedure schema, because that is the
+  textbook term for microneedling. Two pages now sit on that phrase, and the shorter URL belongs
+  to the one with the weaker claim to it. The new page's copy needs to lead on **growth factor**
+  and on the patient's own plasma, and the microneedling page should keep the unqualified term, or
+  the two will compete in search and confuse readers who land on either.
+- **Say what the treatment is without the trademark.** The old name described a specific branded
+  protocol. Describe what is actually done &mdash; growth factors drawn from the patient's own
+  blood, delivered into the skin &mdash; rather than paraphrasing the branded one.
 
 ## T1. Page hero
 
@@ -988,7 +1010,7 @@ Its aside is new, from the document: *Beard growth changes what is possible. BBL
 | Injectables | Collagen biostimulators | 18 | HArmonyCa™ | `treatments/harmonyca.html` |
 | Injectables | Collagen biostimulators | 19 | Sculptra | `treatments/sculptra.html` |
 | Injectables | Regenerative | 20 | PRP Skin Rejuvenation London | `treatments/prp-skin-rejuvenation-london.html` |
-| Injectables | Regenerative | 21 | Vampire Facelift | `treatments/vampire-facelift.html` |
+| Injectables | Regenerative | 21 | Collagen Induction Therapy with Growth Factor | `treatments/collagen-induction-therapy.html` |
 | Laser and device treatments | &mdash; | 01 | Skin Consultation | `treatments/skin-consultation.html` |
 | Laser and device treatments | &mdash; | 02 | Laser Skin Resurfacing | `treatments/laser-skin-resurfacing.html` |
 | Laser and device treatments | &mdash; | 03 | Sciton BBL London | `treatments/sciton-bbl-london.html` |

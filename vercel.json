@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/treatments/vampire-facelift",
+      "destination": "/treatments/collagen-induction-therapy.html",
+      "permanent": true
+    },
+    {
+      "source": "/treatments/vampire-facelift/",
+      "destination": "/treatments/collagen-induction-therapy.html",
+      "permanent": true
+    },
+    {
+      "source": "/treatments/vampire-facelift.html",
+      "destination": "/treatments/collagen-induction-therapy.html",
+      "permanent": true
+    },
+    {
+      "source": "/treatments/collagen-induction-therapy",
+      "destination": "/treatments/collagen-induction-therapy.html",
+      "permanent": false
+    },
+    {
+      "source": "/treatments/collagen-induction-therapy/",
+      "destination": "/treatments/collagen-induction-therapy.html",
+      "permanent": false
+    }
+  ]
+}

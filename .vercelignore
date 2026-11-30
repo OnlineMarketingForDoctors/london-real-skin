@@ -1,0 +1,7 @@
+# Working references, not site content: an archived copy of the old WordPress
+# homepage, screenshots, and the client's brand questionnaire. Nothing on the
+# site links to any of it, but everything in the repo is served, so until this
+# file existed all of it sat on public URLs — including the client's own
+# internal document and the trademarked treatment name we are required to
+# remove. Kept in the repo because they are useful to build from; never shipped.
+assets/references/
