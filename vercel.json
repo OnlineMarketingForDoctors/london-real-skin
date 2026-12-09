@@ -17,6 +17,16 @@
       "permanent": true
     },
     {
+      "source": "/treatments/skin-boosters",
+      "destination": "/treatments/skin-boosters.html",
+      "permanent": false
+    },
+    {
+      "source": "/treatments/skin-boosters/",
+      "destination": "/treatments/skin-boosters.html",
+      "permanent": false
+    },
+    {
       "source": "/treatments/collagen-induction-therapy",
       "destination": "/treatments/collagen-induction-therapy.html",
       "permanent": false

@@ -3964,8 +3964,11 @@ body.bk-open{overflow:hidden}
 @media (max-width:900px){.mncond__head,.mncond__lede{grid-column:1/-1}}
 .mncond__grid{
   margin-top:clamp(34px,4vw,58px);
-  display:grid;grid-template-columns:repeat(4,1fr);gap:0 clamp(20px,2.4vw,38px);
+  display:grid;grid-template-columns:repeat(var(--cols,4),1fr);gap:0 clamp(20px,2.4vw,38px);
 }
+/* Caps any page's --cols below the full desktop width, so a five-up list does
+   not squeeze each item to ~160px before the two-column breakpoint. */
+@media (max-width:1200px){.mncond__grid{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:1000px){.mncond__grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.mncond__grid{grid-template-columns:1fr}}
 .mncond__i{
@@ -3992,7 +3995,7 @@ a.mncond__i:hover::after{opacity:1;transform:none}
 @media (max-width:820px){.mnben__head{grid-template-columns:1fr}}
 .mnben__grid{
   margin-top:clamp(38px,4.6vw,68px);
-  display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,22px);
+  display:grid;grid-template-columns:repeat(var(--cols,5),1fr);gap:clamp(12px,1.4vw,22px);
 }
 @media (max-width:1100px){.mnben__grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:680px){.mnben__grid{grid-template-columns:repeat(2,1fr)}}
@@ -4086,8 +4089,12 @@ a.mncond__i:hover::after{opacity:1;transform:none}
 .mnser__intro + .mnser__intro{margin-top:1.05em}
 .mnser__row{
   margin-top:clamp(36px,4.4vw,64px);
-  display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.5vw,22px);
+  display:grid;grid-template-columns:repeat(var(--cols,5),1fr);gap:clamp(12px,1.5vw,22px);
 }
+/* Pages that offer only two options (skin boosters) would otherwise leave three
+   empty tracks and stretch each card to half the 1480px wrap, which blows the
+   1:1 card image up to ~700px. Cap the row instead of letting it span. */
+.mnser__row--two{--cols:2;max-width:min(100%,880px)}
 @media (max-width:1080px){
   .mnser__row{
     display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
@@ -4095,6 +4102,15 @@ a.mncond__i:hover::after{opacity:1;transform:none}
     padding-inline:var(--gutter);
   }
   .mnser__c{flex:0 0 clamp(230px,66vw,300px);scroll-snap-align:start}
+  /* Two cards do not need a scroller; they fit side by side, then stack. */
+  .mnser__row--two{
+    display:grid;overflow:visible;
+    margin-inline:0;padding-inline:0;padding-bottom:0;
+  }
+  .mnser__row--two .mnser__c{flex:initial}
+}
+@media (max-width:700px){
+  .mnser__row--two{--cols:1}
 }
 .mnser__c{
   background:rgba(231,238,245,.05);border:1px solid var(--line-light);
